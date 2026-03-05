@@ -1,0 +1,295 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333333;
+    background-color: #F5F5F5;
+}
+
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #FFFFFF;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 20px;
+    font-weight: 300;
+    opacity: 0.9;
+}
+
+nav {
+    background-color: #2D3748;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.menu a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.menu a:hover {
+    color: #667eea;
+}
+
+
+section {
+    padding: 60px 0;
+}
+
+section h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #2D3748;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.secao-descricao {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 40px auto;
+    color: #4A5568;
+}
+
+
+.secao-sobre {
+    background-color: #FFFFFF;
+}
+
+.sobre-conteudo {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.foto-perfil {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #667eea;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.sobre-texto {
+    flex: 1;
+    min-width: 300px;
+}
+
+.sobre-texto p {
+    margin-bottom: 20px;
+    color: #4A5568;
+    text-align: justify;
+}
+
+
+.secao-tecnologias {
+    background-color: #F7FAFC;
+}
+
+.tecnologias-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.tecnologia-card {
+    background-color: #FFFFFF;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tecnologia-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.tecnologia-icone {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 15px;
+}
+
+.tecnologia-card h3 {
+    font-size: 22px;
+    color: #2D3748;
+    margin-bottom: 10px;
+}
+
+.tecnologia-card p {
+    color: #718096;
+    font-size: 15px;
+}
+
+.proximos-passos {
+    text-align: center;
+    color: #4A5568;
+    font-size: 17px;
+}
+
+.secao-projetos {
+    background-color: #FFFFFF;
+}
+
+.secao-projetos > .container > p {
+    text-align: center;
+    color: #4A5568;
+    margin-bottom: 40px;
+}
+
+.projeto {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 40px;
+    padding: 25px;
+    background-color: #F7FAFC;
+    border-radius: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.projeto-imagem {
+    width: 400px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.projeto-info {
+    flex: 1;
+    min-width: 300px;
+}
+
+.projeto-info h3 {
+    font-size: 24px;
+    color: #2D3748;
+    margin-bottom: 15px;
+}
+
+.projeto-info p {
+    color: #4A5568;
+    line-height: 1.8;
+}
+
+
+.secao-contato {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #FFFFFF;
+    text-align: center;
+}
+
+.secao-contato h2 {
+    color: #FFFFFF;
+}
+
+.secao-contato p {
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    font-size: 17px;
+    opacity: 0.95;
+}
+
+.contato-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.contato-link {
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 12px 30px;
+    border: 2px solid #FFFFFF;
+    border-radius: 30px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.contato-link:hover {
+    background-color: #FFFFFF;
+    color: #667eea;
+}
+
+
+footer {
+    background-color: #2D3748;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 25px 0;
+}
+
+footer p {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 36px;
+    }
+    
+    .menu {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    
+    .sobre-conteudo {
+        flex-direction: column;
+    }
+    
+    .projeto {
+        flex-direction: column;
+    }
+    
+    .projeto-imagem {
+        width: 100%;
+        height: auto;
+    }
+}
